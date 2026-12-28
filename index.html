@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ummul-Adfaal Online Academy</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #26352d;
+      background: #f8faf7;
+    }
+
+    header {
+      background: #123c2c;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    header h2 { font-size: 21px; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 75px 20px;
+      background: #e5f0e8;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      color: #123c2c;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #b58a38;
+      color: white;
+      padding: 12px 25px;
+      margin-top: 22px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    section { padding: 50px 7%; }
+
+    section h2 {
+      text-align: center;
+      color: #123c2c;
+      margin-bottom: 25px;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .course {
+      background: white;
+      padding: 22px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px #00000012;
+    }
+
+    .course h3 { color: #176044; }
+
+    .about {
+      background: #e5f0e8;
+      text-align: center;
+    }
+
+    footer {
+      background: #123c2c;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    @media(max-width: 600px) {
+      .hero h1 { font-size: 28px; }
+      nav a { margin-left: 8px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>UMMUL-ADFAAL</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Welcome to Ummul-Adfaal Online Academy</h1>
+  <p>
+    A place for children and adult females to learn
+    the Qur'an, Arabic, Islamic Studies and Computer Science.
+  </p>
+  <a class="btn" href="#courses">Explore Our Courses</a>
+</section>
+
+<section id="courses">
+  <h2>Our Courses</h2>
+
+  <div class="courses">
+    <div class="course">
+      <h3>Tahfeezul Qur'an</h3>
+      <p>Qur'an memorisation and revision.</p>
+    </div>
+
+    <div class="course">
+      <h3>Tarteel</h3>
+      <p>Learning proper Qur'an recitation.</p>
+    </div>
+
+    <div class="course">
+      <h3>Qira'ah</h3>
+      <p>Learning to read the Qur'an.</p>
+    </div>
+
+    <div class="course">
+      <h3>Arabic Language</h3>
+      <p>Learning Arabic speaking and understanding.</p>
+    </div>
+
+    <div class="course">
+      <h3>Dirasaatul Islamiyyah</h3>
+      <p>Islamic knowledge and studies.</p>
+    </div>
+
+    <div class="course">
+      <h3>Dirasaatul Arabiyyah</h3>
+      <p>Arabic language studies.</p>
+    </div>
+
+    <div class="course">
+      <h3>Kitaabah</h3>
+      <p>Arabic writing skills.</p>
+    </div>
+
+    <div class="course">
+      <h3>Computer Science</h3>
+      <p>Basic computer education and digital skills.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Our Academy</h2>
+  <p>
+    Ummul-Adfaal Online Academy provides learning
+    opportunities for children and adult females.
+    Students will have access to live classes and
+    recorded lessons after administrator approval.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Ummul-Adfaal Online Academy</p>
+  <p>Knowledge, Faith and Excellence.</p>
+</footer>
+
+</body>
+</html>
