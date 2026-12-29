@@ -1,134 +1,225 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ummul-Adfaal Online Academy</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ummul-Adfaal Online Academy</title>
 
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #26352d;
-      background: #f8faf7;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
 
-    header {
-      background: #123c2c;
-      color: white;
-      padding: 18px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+html { scroll-behavior: smooth; }
 
-    header h2 { font-size: 21px; }
+body {
+  background: #f8faf7;
+  color: #26352d;
+  line-height: 1.7;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 15px;
-    }
+header {
+  background: #123c2c;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 
-    .hero {
-      text-align: center;
-      padding: 75px 20px;
-      background: #e5f0e8;
-    }
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: #f1d28b;
+}
 
-    .hero h1 {
-      font-size: 36px;
-      color: #123c2c;
-      margin-bottom: 15px;
-    }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
 
-    .hero p {
-      max-width: 650px;
-      margin: auto;
-    }
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
 
-    .btn {
-      display: inline-block;
-      background: #b58a38;
-      color: white;
-      padding: 12px 25px;
-      margin-top: 22px;
-      border-radius: 6px;
-      text-decoration: none;
-    }
+nav a:hover { color: #f1d28b; }
 
-    section { padding: 50px 7%; }
+.hero {
+  background: linear-gradient(135deg, #e4f0e7, #f8f5e9);
+  padding: 85px 7%;
+  text-align: center;
+}
 
-    section h2 {
-      text-align: center;
-      color: #123c2c;
-      margin-bottom: 25px;
-    }
+.hero h1 {
+  color: #123c2c;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
 
-    .courses {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
+.hero p {
+  max-width: 680px;
+  margin: auto;
+}
 
-    .course {
-      background: white;
-      padding: 22px;
-      border-radius: 10px;
-      box-shadow: 0 2px 10px #00000012;
-    }
+.btn {
+  display: inline-block;
+  background: #b58a38;
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  margin: 12px 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
 
-    .course h3 { color: #176044; }
+.btn:hover { background: #926b25; }
 
-    .about {
-      background: #e5f0e8;
-      text-align: center;
-    }
+section { padding: 55px 7%; }
 
-    footer {
-      background: #123c2c;
-      color: white;
-      text-align: center;
-      padding: 25px;
-    }
+.section-title {
+  color: #123c2c;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
 
-    @media(max-width: 600px) {
-      .hero h1 { font-size: 28px; }
-      nav a { margin-left: 8px; }
-    }
-  </style>
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.course {
+  background: white;
+  padding: 23px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #00000010;
+  border-bottom: 3px solid #b58a38;
+}
+
+.course h3 { color: #176044; }
+
+.about {
+  background: #e5f0e8;
+  text-align: center;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+}
+
+.registration {
+  background: white;
+}
+
+.form-box {
+  max-width: 600px;
+  margin: auto;
+  background: #f8faf7;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+label {
+  display: block;
+  margin-top: 13px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  background: white;
+}
+
+.form-note {
+  background: #fff4d9;
+  padding: 12px;
+  border-radius: 6px;
+  margin: 15px 0;
+  font-size: 13px;
+}
+
+.login {
+  text-align: center;
+  background: #e5f0e8;
+}
+
+.contact {
+  text-align: center;
+}
+
+footer {
+  background: #123c2c;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+@media(max-width: 600px) {
+  header { justify-content: center; }
+  nav { justify-content: center; }
+  .hero h1 { font-size: 27px; }
+  .section-title { font-size: 24px; }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-  <h2>UMMUL-ADFAAL</h2>
+  <div class="logo">UMMUL-ADFAAL</div>
   <nav>
     <a href="#home">Home</a>
     <a href="#courses">Courses</a>
-    <a href="#about">About</a>
+    <a href="#about">About Us</a>
+    <a href="#register">Register</a>
+    <a href="#login">Login</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <section class="hero" id="home">
   <h1>Welcome to Ummul-Adfaal Online Academy</h1>
   <p>
-    A place for children and adult females to learn
-    the Qur'an, Arabic, Islamic Studies and Computer Science.
+    Empowering children and adult females through
+    Qur'anic education, Arabic language, Islamic studies
+    and modern computer education.
   </p>
-  <a class="btn" href="#courses">Explore Our Courses</a>
+  <a href="#register" class="btn">Apply Now</a>
+  <a href="#courses" class="btn">Explore Courses</a>
+</section>
+
+<section id="about" class="about">
+  <h2 class="section-title">About Our Academy</h2>
+  <p>
+    Ummul-Adfaal Online Academy is an educational platform
+    dedicated to helping children and adult females gain
+    authentic Islamic knowledge, Qur'anic education,
+    Arabic language skills and digital skills.
+    We offer both live online classes and recorded lessons.
+  </p>
 </section>
 
 <section id="courses">
-  <h2>Our Courses</h2>
+  <h2 class="section-title">Our Courses</h2>
 
   <div class="courses">
     <div class="course">
@@ -143,27 +234,27 @@
 
     <div class="course">
       <h3>Qira'ah</h3>
-      <p>Learning to read the Qur'an.</p>
-    </div>
-
-    <div class="course">
-      <h3>Arabic Language</h3>
-      <p>Learning Arabic speaking and understanding.</p>
+      <p>Developing Qur'an reading skills.</p>
     </div>
 
     <div class="course">
       <h3>Dirasaatul Islamiyyah</h3>
-      <p>Islamic knowledge and studies.</p>
+      <p>Learning Islamic knowledge and values.</p>
     </div>
 
     <div class="course">
       <h3>Dirasaatul Arabiyyah</h3>
-      <p>Arabic language studies.</p>
+      <p>Arabic studies and language learning.</p>
+    </div>
+
+    <div class="course">
+      <h3>Arabic Language</h3>
+      <p>Arabic speaking and understanding.</p>
     </div>
 
     <div class="course">
       <h3>Kitaabah</h3>
-      <p>Arabic writing skills.</p>
+      <p>Arabic writing and composition.</p>
     </div>
 
     <div class="course">
@@ -173,14 +264,74 @@
   </div>
 </section>
 
-<section class="about" id="about">
-  <h2>About Our Academy</h2>
-  <p>
-    Ummul-Adfaal Online Academy provides learning
-    opportunities for children and adult females.
-    Students will have access to live classes and
-    recorded lessons after administrator approval.
-  </p>
+<section id="register" class="registration">
+  <h2 class="section-title">Student Registration</h2>
+
+  <div class="form-box">
+    <p>Welcome! Fill in your details to apply for admission.</p>
+
+    <div class="form-note">
+      Registration is subject to administrator approval.
+      This demonstration form does not yet submit or store
+      student information.
+    </div>
+
+    <form onsubmit="event.preventDefault(); alert('Registration system is not connected yet. Please contact the academy administrator.');">
+
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter your full name" required>
+
+      <label>Email Address</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Phone Number</label>
+      <input type="tel" placeholder="Enter your phone number" required>
+
+      <label>Student Category</label>
+      <select required>
+        <option value="">Select category</option>
+        <option>Child</option>
+        <option>Adult Female</option>
+      </select>
+
+      <label>Course of Interest</label>
+      <select required>
+        <option value="">Select a course</option>
+        <option>Tahfeezul Qur'an</option>
+        <option>Tarteel</option>
+        <option>Qira'ah</option>
+        <option>Dirasaatul Islamiyyah</option>
+        <option>Dirasaatul Arabiyyah</option>
+        <option>Arabic Language</option>
+        <option>Kitaabah</option>
+        <option>Computer Science</option>
+      </select>
+
+      <label>Preferred Class Type</label>
+      <select required>
+        <option value="">Choose class type</option>
+        <option>Live Classes</option>
+        <option>Recorded Lessons</option>
+        <option>Both</option>
+      </select>
+
+      <label>Additional Information</label>
+      <textarea rows="4" placeholder="Write additional information"></textarea>
+
+      <button class="btn" type="submit">Submit Application</button>
+    </form>
+  </div>
+</section>
+
+<section id="login" class="login">
+  <h2 class="section-title">Student Login</h2>
+  <p>Approved students will be able to access their learning dashboard.</p>
+  <p>Student login will be available after the secure account system is connected.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <p>For enquiries and admission information, please contact the academy administrator.</p>
 </section>
 
 <footer>
