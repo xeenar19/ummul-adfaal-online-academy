@@ -8,6 +8,32 @@
 <title>Ummul-Adfaal Online Academy</title>
 
 <style>
+  .image-gallery {
+  padding: 40px 20px;
+  text-align: center;
+  background: #f8faf7;
+}
+
+.image-gallery h2 {
+  color: #174c3b;
+  margin-bottom: 25px;
+}
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.gallery-container img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
 * {
   margin: 0;
   padding: 0;
@@ -333,7 +359,21 @@ footer {
   <h2 class="section-title">Contact Us</h2>
   <p>For enquiries and admission information, please contact the academy administrator.</p>
 </section>
+<section class="image-gallery">
+  <h2>Our Academy Gallery</h2>
 
+  <div class="gallery-container">
+    <img src="272ef595-4be9-4dca-974b-619002d4b68a.png"
+         alt="Ummul-Adfaal Online Class">
+
+    <img src="8f2af03c-0504-46b4-baf8-5c1c37e29bc1.png"
+         alt="Online Islamic Learning">
+
+    <img src="afbe1b17-8faa-4bc1-bb4e-5066eb3fa222.png"
+         alt="Ummul-Adfaal Academy">
+  </div>
+</section>
+  
 <footer>
   <p>© 2026 Ummul-Adfaal Online Academy</p>
   <p>Knowledge, Faith and Excellence.</p>
