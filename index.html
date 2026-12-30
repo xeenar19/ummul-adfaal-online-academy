@@ -338,6 +338,29 @@ footer {
   <p>© 2026 Ummul-Adfaal Online Academy</p>
   <p>Knowledge, Faith and Excellence.</p>
 </footer>
+  
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 
+  import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+  import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyBir6pTJPLoRpzVVKqtXpjo2TZUfdPs4Hk",
+    authDomain: "ummul-adfaal-online-academy.firebaseapp.com",
+    projectId: "ummul-adfaal-online-academy",
+    storageBucket: "ummul-adfaal-online-academy.firebasestorage.app",
+    messagingSenderId: "962251961508",
+    appId: "1:962251961508:web:e8e57d5f147697bb726231"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+
+  console.log("Firebase connected successfully!");
+</script>
+  
 </body>
 </html>
